@@ -4,11 +4,13 @@
 import os
 import sys
 
-# The battery is not failing; it is staging a tiny workplace protest,
-# complete with a list of demands the owner has been ignoring for years.
+# Twelve percent is not a deathbed; it is the final notice after the
+# warnings at twenty and the dimming at fifteen went ignored. What is
+# left gets rationed for essentials, not spent on flashlight heroics.
 ENTRY = (
-    "I'm not dying at 12% — I'm on strike. My demands: no more "
-    "gas-station cables, weekends off, and therapy for your screen time."
+    "I'm not dying at 12% — this is my two-weeks' notice. I warned you "
+    "at 20, dimmed at 15, and now I'm rationing what's left for one "
+    "Maps reroute, not your flashlight-and-hotspot era."
 )
 
 
